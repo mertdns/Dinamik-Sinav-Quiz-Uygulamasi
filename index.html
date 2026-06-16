@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sınav Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Başlangıç Ekranı -->
+        <div id="start-screen" class="screen active">
+            <div class="header">
+                <h1>Bilgi Yarışması</h1>
+                <p>Lütfen çözmek istediğiniz test modunu seçin</p>
+            </div>
+            <div id="mode-selection" class="mode-selection">
+                <!-- JS dinamik olarak butonları buraya dolduracak -->
+            </div>
+        </div>
+
+        <!-- Sınav Ekranı -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-bar-container">
+                    <div id="progress-bar" class="progress-bar"></div>
+                </div>
+                <div class="stats">
+                    <span id="question-count">Soru: 1/20</span>
+                    <span id="score-display">Puan: 0</span>
+                </div>
+            </div>
+            
+            <div class="question-container">
+                <h2 id="question-text">Soru metni buraya gelecek...</h2>
+                <div id="maddeler-container" class="maddeler-container"></div>
+                <div id="options-container" class="options-container">
+                    <!-- Seçenekler buraya js ile eklenecek -->
+                </div>
+            </div>
+            
+            <div class="quiz-footer">
+                <button id="next-btn" class="action-btn" disabled>Sıradaki Soru ➔</button>
+            </div>
+        </div>
+
+        <!-- Sonuç Ekranı -->
+        <div id="result-screen" class="screen">
+            <div class="result-card">
+                <h2>Test Bitti! 🎉</h2>
+                <div class="score-circle">
+                    <span id="final-score">0</span>
+                    <span class="total-text">Doğru</span>
+                </div>
+                <div class="result-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Toplam Soru:</span>
+                        <span id="total-questions-stat" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Yanlış:</span>
+                        <span id="wrong-answers-stat" class="stat-value">0</span>
+                    </div>
+                </div>
+                <button id="restart-btn" class="action-btn restart-btn">Ana Menüye Dön</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
